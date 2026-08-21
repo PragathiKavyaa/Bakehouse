@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshMart — fresh groceries, daily essentials and fast doorstep delivery.">
+  <title>FreshMart | Freshness Delivered Daily</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Announcement -->
+  <div class="announcement">
+    <div class="container announcement-inner">
+      <span>Fresh deals every day</span>
+      <span class="announcement-dot">•</span>
+      <span>Free delivery above ₹999</span>
+      <span class="announcement-dot">•</span>
+      <span>Open daily 7 AM – 10 PM</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a href="#home" class="brand" aria-label="FreshMart home">
+        <span class="brand-mark">F</span>
+        <span>fresh<span>mart</span></span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#deals" class="nav-link">Deals</a>
+        <a href="#why-us" class="nav-link">Why Us</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn search-toggle" id="searchToggle" aria-label="Open search">⌕</button>
+        <button class="cart-btn" id="cartBtn" aria-label="Open shopping cart">
+          <span>Cart</span>
+          <strong id="cartCount">0</strong>
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="search-panel" id="searchPanel">
+      <div class="container search-panel-inner">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Search fruits, vegetables, dairy, snacks..." autocomplete="off">
+        <button id="clearSearch" aria-label="Clear search">×</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> Your everyday grocery partner</div>
+          <h1>Fresh food.<br><em>Better living.</em></h1>
+          <p>Farm-fresh produce, trusted brands and everyday essentials — carefully selected and delivered to your doorstep.</p>
+          <div class="hero-buttons">
+            <a href="#deals" class="btn btn-primary">Shop today's deals <span>→</span></a>
+            <a href="#categories" class="btn btn-ghost">Explore categories</a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-avatars">
+              <span>R</span><span>P</span><span>A</span><span>S</span>
+            </div>
+            <div><strong>25,000+</strong><small>happy families shop with us</small></div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-label">FRESH PICK</div>
+          <div class="hero-card-product">
+            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=900&q=85" alt="Fresh fruits">
+          </div>
+          <div class="hero-card-info">
+            <div>
+              <small>Seasonal basket</small>
+              <h3>Garden Fresh Box</h3>
+            </div>
+            <strong>₹399</strong>
+          </div>
+          <button class="mini-add add-product" data-product="Garden Fresh Box" data-price="399">Add to cart +</button>
+        </div>
+      </div>
+      <div class="hero-scroll">SCROLL TO DISCOVER <span>↓</span></div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><strong>15K+</strong><span>Products</span></div>
+        <div class="stat"><strong>25K+</strong><span>Families served</span></div>
+        <div class="stat"><strong>30 min</strong><span>Express delivery</span></div>
+        <div class="stat"><strong>4.9/5</strong><span>Customer rating</span></div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">SHOP BY CATEGORY</span>
+            <h2>Everything your kitchen needs.</h2>
+          </div>
+          <p>From your morning fruits to late-night snacks, find quality products under one roof.</p>
+        </div>
+
+        <div class="category-grid">
+          <a class="category-card category-large" href="#deals" data-category="Fruits & Vegetables">
+            <div class="category-image">
+              <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=900&q=80" alt="Fruits and vegetables">
+            </div>
+            <div class="category-content"><span>01</span><h3>Fruits & Vegetables</h3><p>Picked fresh every morning</p><b>Explore →</b></div>
+          </a>
+          <a class="category-card" href="#deals" data-category="Dairy">
+            <div class="category-image">
+              <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=700&q=80" alt="Dairy products">
+            </div>
+            <div class="category-content"><span>02</span><h3>Dairy & Eggs</h3><p>Daily essentials</p><b>Explore →</b></div>
+          </a>
+          <a class="category-card" href="#deals" data-category="Pantry">
+            <div class="category-image">
+              <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80" alt="Pantry staples">
+            </div>
+            <div class="category-content"><span>03</span><h3>Pantry Staples</h3><p>Rice, grains & more</p><b>Explore →</b></div>
+          </a>
+          <a class="category-card" href="#deals" data-category="Snacks">
+            <div class="category-image">
+              <img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=700&q=80" alt="Snacks">
+            </div>
+            <div class="category-content"><span>04</span><h3>Snacks & Beverages</h3><p>For every craving</p><b>Explore →</b></div>
+          </a>
+          <a class="category-card" href="#deals" data-category="Household">
+            <div class="category-image">
+              <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=700&q=80" alt="Household essentials">
+            </div>
+            <div class="category-content"><span>05</span><h3>Home Essentials</h3><p>Clean & care</p><b>Explore →</b></div>
+          </a>
+          <a class="category-card" href="#deals" data-category="Personal Care">
+            <div class="category-image">
+              <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="Personal care products">
+            </div>
+            <div class="category-content"><span>06</span><h3>Personal Care</h3><p>Everyday wellness</p><b>Explore →</b></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deals -->
+    <section class="section deals-section" id="deals">
+      <div class="container">
+        <div class="deal-banner">
+          <div>
+            <span class="section-kicker">WEEKEND MARKET</span>
+            <h2>Up to <em>40% off</em><br>your weekly essentials.</h2>
+            <p>Limited-time offers on fresh produce, pantry staples and family favourites.</p>
+          </div>
+          <div class="countdown-wrap">
+            <small>OFFER ENDS IN</small>
+            <div class="countdown" id="countdown">
+              <div><strong id="days">02</strong><span>Days</span></div>
+              <i>:</i>
+              <div><strong id="hours">12</strong><span>Hrs</span></div>
+              <i>:</i>
+              <div><strong id="minutes">45</strong><span>Min</span></div>
+              <i>:</i>
+              <div><strong id="seconds">30</strong><span>Sec</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-toolbar">
+          <div>
+            <span class="section-kicker">BEST SELLERS</span>
+            <h2>Customers are loving these.</h2>
+          </div>
+          <div class="filter-buttons" id="filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="fresh">Fresh</button>
+            <button class="filter" data-filter="pantry">Pantry</button>
+            <button class="filter" data-filter="home">Home</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productGrid">
+          <article class="product-card" data-type="fresh" data-name="Alphonso Mangoes">
+            <div class="product-image">
+              <span class="badge">-25%</span>
+              <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=700&q=80" alt="Mangoes">
+              <button class="quick-add add-product" data-product="Alphonso Mangoes" data-price="299">+</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Fresh produce</span>
+              <h3>Alphonso Mangoes</h3>
+              <div class="rating">★★★★★ <small>(128)</small></div>
+              <div class="price"><strong>₹299</strong><del>₹399</del><span>1 kg</span></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-type="fresh" data-name="Farm Fresh Avocado">
+            <div class="product-image">
+              <span class="badge">-15%</span>
+              <img src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=700&q=80" alt="Avocado">
+              <button class="quick-add add-product" data-product="Farm Fresh Avocado" data-price="179">+</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Fresh produce</span>
+              <h3>Farm Fresh Avocado</h3>
+              <div class="rating">★★★★★ <small>(96)</small></div>
+              <div class="price"><strong>₹179</strong><del>₹210</del><span>500 g</span></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-type="pantry" data-name="Organic Basmati Rice">
+            <div class="product-image">
+              <span class="badge">-20%</span>
+              <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80" alt="Basmati rice">
+              <button class="quick-add add-product" data-product="Organic Basmati Rice" data-price="649">+</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Pantry</span>
+              <h3>Organic Basmati Rice</h3>
+              <div class="rating">★★★★★ <small>(204)</small></div>
+              <div class="price"><strong>₹649</strong><del>₹810</del><span>5 kg</span></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-type="pantry" data-name="Cold Pressed Oil">
+            <div class="product-image">
+              <span class="badge">-18%</span>
+              <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=700&q=80" alt="Cooking oil">
+              <button class="quick-add add-product" data-product="Cold Pressed Oil" data-price="425">+</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Pantry</span>
+              <h3>Cold Pressed Oil</h3>
+              <div class="rating">★★★★☆ <small>(83)</small></div>
+              <div class="price"><strong>₹425</strong><del>₹520</del><span>1 L</span></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-type="home" data-name="Plant Based Dish Wash">
+            <div class="product-image">
+              <span class="badge">NEW</span>
+              <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=700&q=80" alt="Household cleaning products">
+              <button class="quick-add add-product" data-product="Plant Based Dish Wash" data-price="199">+</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Home care</span>
+              <h3>Plant Based Dish Wash</h3>
+              <div class="rating">★★★★★ <small>(61)</small></div>
+              <div class="price"><strong>₹199</strong><del>₹245</del><span>500 ml</span></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-type="home" data-name="Everyday Hand Wash">
+            <div class="product-image">
+              <span class="badge">-10%</span>
+              <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="Personal care">
+              <button class="quick-add add-product" data-product="Everyday Hand Wash" data-price="149">+</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Personal care</span>
+              <h3>Everyday Hand Wash</h3>
+              <div class="rating">★★★★★ <small>(74)</small></div>
+              <div class="price"><strong>₹149</strong><del>₹165</del><span>250 ml</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="section why-section" id="why-us">
+      <div class="container why-grid">
+        <div class="why-visual">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=85" alt="Fresh supermarket produce">
+          <div class="visual-card">
+            <strong>98%</strong>
+            <span>orders delivered<br>on time</span>
+          </div>
+        </div>
+        <div class="why-copy">
+          <span class="section-kicker">THE FRESHMART PROMISE</span>
+          <h2>A better grocery run, from shelf to doorstep.</h2>
+          <p>We work directly with trusted farmers, makers and suppliers to bring you products that are fresh, fairly priced and worth coming back for.</p>
+
+          <div class="promise-list">
+            <div class="promise">
+              <span class="promise-icon">✦</span>
+              <div><h3>Freshness checked daily</h3><p>Our team inspects produce every morning before it reaches the shelf.</p></div>
+            </div>
+            <div class="promise">
+              <span class="promise-icon">↗</span>
+              <div><h3>Fast & reliable delivery</h3><p>Choose express delivery or schedule a convenient time for your family.</p></div>
+            </div>
+            <div class="promise">
+              <span class="promise-icon">♡</span>
+              <div><h3>Simple, honest pricing</h3><p>No surprises at checkout. Great value on the products you buy most.</p></div>
+            </div>
+          </div>
+
+          <a href="#contact" class="text-link">Learn more about FreshMart <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section steps-section">
+      <div class="container">
+        <div class="center-heading">
+          <span class="section-kicker">HOW IT WORKS</span>
+          <h2>Groceries without the grocery run.</h2>
+          <p>Three simple steps and your essentials are on their way.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card"><span>01</span><div class="step-icon">⌕</div><h3>Pick your favourites</h3><p>Browse thousands of fresh products and everyday essentials.</p></div>
+          <div class="step-card"><span>02</span><div class="step-icon">＋</div><h3>Build your basket</h3><p>Add what you need and choose your preferred delivery slot.</p></div>
+          <div class="step-card"><span>03</span><div class="step-icon">✓</div><h3>Relax. We deliver.</h3><p>Our team packs with care and brings everything to your door.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">REAL FAMILIES. REAL LOVE.</span>
+            <h2>What our customers say.</h2>
+          </div>
+          <div class="review-score"><strong>4.9</strong><span>★★★★★<small>2,800+ reviews</small></span></div>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card"><div class="quote">“</div><p>FreshMart has completely changed my weekly shopping routine. The vegetables are genuinely fresh and delivery is always on time.</p><div class="reviewer"><span>AK</span><div><strong>Ananya Krishnan</strong><small>Verified customer</small></div></div></article>
+          <article class="review-card featured-review"><div class="quote">“</div><p>I ordered groceries for a family function at 6 PM and everything arrived before dinner. Great packaging, great quality and zero hassle.</p><div class="reviewer"><span>RS</span><div><strong>Rahul Sharma</strong><small>Verified customer</small></div></div></article>
+          <article class="review-card"><div class="quote">“</div><p>The weekend deals are fantastic. I save money without compromising on brands or quality. My go-to supermarket now.</p><div class="reviewer"><span>PN</span><div><strong>Priya Nair</strong><small>Verified customer</small></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Newsletter -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-copy">
+          <span class="section-kicker">LET'S STAY CONNECTED</span>
+          <h2>Good food is better<br>when it's <em>easy.</em></h2>
+          <p>Get weekly deals, fresh arrivals and useful kitchen inspiration in your inbox.</p>
+          <div class="contact-details">
+            <a href="tel:+919876543210"><span>☎</span> +91 98765 43210</a>
+            <a href="mailto:hello@freshmart.in"><span>✉</span> hello@freshmart.in</a>
+            <span><span>⌖</span> 24 Market Road, Chennai, Tamil Nadu</span>
+          </div>
+        </div>
+        <form class="newsletter" id="newsletterForm">
+          <div class="newsletter-head"><span>FRESH NEWS</span><small>Join 18,000+ subscribers</small></div>
+          <label for="email">Your email address</label>
+          <div class="email-row">
+            <input id="email" type="email" placeholder="you@example.com" required>
+            <button class="btn btn-primary" type="submit">Subscribe →</button>
+          </div>
+          <small class="form-note">No spam. Just useful deals and fresh-market updates.</small>
+          <div class="newsletter-success" id="newsletterSuccess">✓ You're on the list. Welcome to FreshMart!</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div>
+        <a href="#home" class="brand footer-brand"><span class="brand-mark">F</span><span>fresh<span>mart</span></span></a>
+        <p>Fresh choices for everyday living.</p>
+      </div>
+      <div class="footer-links">
+        <div><strong>Explore</strong><a href="#categories">Categories</a><a href="#deals">Deals</a><a href="#why-us">Our promise</a></div>
+        <div><strong>Help</strong><a href="#contact">Contact us</a><a href="#contact">Delivery info</a><a href="#contact">Returns</a></div>
+        <div><strong>Follow</strong><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">WhatsApp</a></div>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 FreshMart. All rights reserved.</span><span>Made for fresh, simple living.</span></div>
+  </footer>
+
+  <!-- Sticky contact buttons -->
+  <div class="floating-actions" aria-label="Quick contact">
+    <a class="float-btn whatsapp" href="https://wa.me/919876543210?text=Hello%20FreshMart%2C%20I%20need%20help%20with%20my%20grocery%20order." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">◔</a>
+    <a class="float-btn phone" href="tel:+919876543210" aria-label="Call FreshMart">☎</a>
+    <a class="float-btn mail" href="mailto:hello@freshmart.in" aria-label="Email FreshMart">✉</a>
+  </div>
+
+  <!-- Cart drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head"><div><span class="section-kicker">YOUR BASKET</span><h3>Shopping cart</h3></div><button id="closeCart">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart">Your basket is empty.<br><small>Add a few favourites to get started.</small></div></div>
+    <div class="cart-footer"><div><span>Estimated total</span><strong id="cartTotal">₹0</strong></div><button class="btn btn-primary checkout-btn" id="checkoutBtn">Proceed to checkout →</button></div>
+  </aside>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">Added to your basket ✓</div>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

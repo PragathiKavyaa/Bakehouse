@@ -1,0 +1,313 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BakeHouse — freshly baked breads, cakes, pastries and desserts delivered to your doorstep.">
+    <title>BakeHouse | Freshly Baked Happiness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <div class="announcement">
+      <div class="container announcement-inner">
+        <span>Freshly baked every morning</span>
+        <span class="announcement-dot">•</span>
+        <span>Free delivery above ₹799</span>
+        <span class="announcement-dot">•</span>
+        <span>Open daily 7 AM – 10 PM</span>
+      </div>
+    </div>
+
+    <header class="site-header" id="top">
+      <nav class="navbar container">
+        <a href="#home" class="brand" aria-label="BakeHouse home">
+          <span class="brand-mark">B</span>
+          <span>bake<span>house</span></span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#categories" class="nav-link">Categories</a>
+          <a href="#deals" class="nav-link">Deals</a>
+          <a href="#why-us" class="nav-link">Why Us</a>
+          <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <button class="icon-btn search-toggle" id="searchToggle" aria-label="Open search">⌕</button>
+          <button class="cart-btn" id="cartBtn" aria-label="Open shopping cart">
+            <span>Cart</span>
+            <strong id="cartCount">0</strong>
+          </button>
+          <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="search-panel" id="searchPanel">
+        <div class="container search-panel-inner">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search cakes, breads, pastries, cookies..." autocomplete="off">
+          <button id="clearSearch" aria-label="Clear search">×</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> Your neighbourhood bakery</div>
+            <h1>Fresh from<br><em>our oven.</em></h1>
+            <p>Handcrafted breads, celebration cakes, buttery pastries and sweet treats — baked fresh with love and delivered to your doorstep.</p>
+            <div class="hero-buttons">
+              <a href="#deals" class="btn btn-primary">Shop today's bakes <span>→</span></a>
+              <a href="#categories" class="btn btn-ghost">Explore menu</a>
+            </div>
+            <div class="hero-proof">
+              <div class="proof-avatars"><span>A</span><span>R</span><span>P</span><span>S</span></div>
+              <div><strong>12,000+</strong><small>happy customers order from us</small></div>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-card-label">BAKER'S PICK</div>
+            <div class="hero-card-product">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Chocolate cake">
+            </div>
+            <div class="hero-card-info">
+              <div><small>Freshly baked</small><h3>Belgian Chocolate Cake</h3></div>
+              <strong>₹549</strong>
+            </div>
+            <button class="mini-add add-product" data-product="Belgian Chocolate Cake" data-price="549">Add to cart +</button>
+          </div>
+        </div>
+        <div class="hero-scroll">SCROLL TO DISCOVER <span>↓</span></div>
+      </section>
+
+      <section class="stats">
+        <div class="container stats-grid">
+          <div class="stat"><strong>80+</strong><span>Fresh bakes daily</span></div>
+          <div class="stat"><strong>12K+</strong><span>Happy customers</span></div>
+          <div class="stat"><strong>30 min</strong><span>Express delivery</span></div>
+          <div class="stat"><strong>4.9/5</strong><span>Customer rating</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="categories">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">SHOP BY CATEGORY</span>
+              <h2>Something delicious for every craving.</h2>
+            </div>
+            <p>From breakfast breads to birthday cakes, discover your next favourite bake.</p>
+          </div>
+
+          <div class="category-grid">
+            <a class="category-card category-large" href="#deals" data-category="Cakes">
+              <div class="category-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" alt="Cakes"></div>
+              <div class="category-content"><span>01</span><h3>Cakes</h3><p>Made for every celebration</p><b>Explore →</b></div>
+            </a>
+            <a class="category-card" href="#deals" data-category="Breads">
+              <div class="category-image"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Fresh breads"></div>
+              <div class="category-content"><span>02</span><h3>Breads</h3><p>Soft, warm & freshly baked</p><b>Explore →</b></div>
+            </a>
+            <a class="category-card" href="#deals" data-category="Pastries">
+              <div class="category-image"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="Pastries"></div>
+              <div class="category-content"><span>03</span><h3>Pastries</h3><p>Buttery layers of joy</p><b>Explore →</b></div>
+            </a>
+            <a class="category-card" href="#deals" data-category="Cookies">
+              <div class="category-image"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=80" alt="Cookies"></div>
+              <div class="category-content"><span>04</span><h3>Cookies</h3><p>Crispy, chewy & irresistible</p><b>Explore →</b></div>
+            </a>
+            <a class="category-card" href="#deals" data-category="Desserts">
+              <div class="category-image"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=80" alt="Desserts"></div>
+              <div class="category-content"><span>05</span><h3>Desserts</h3><p>Little cups of happiness</p><b>Explore →</b></div>
+            </a>
+            <a class="category-card" href="#deals" data-category="Savouries">
+              <div class="category-image"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80" alt="Savouries"></div>
+              <div class="category-content"><span>06</span><h3>Savouries</h3><p>Perfect for tea time</p><b>Explore →</b></div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section deals-section" id="deals">
+        <div class="container">
+          <div class="deal-banner">
+            <div>
+              <span class="section-kicker">WEEKEND BAKERY</span>
+              <h2>Up to <em>30% off</em><br>your favourite treats.</h2>
+              <p>Limited-time offers on cakes, breads, pastries and family favourites.</p>
+            </div>
+            <div class="countdown-wrap">
+              <small>OFFER ENDS IN</small>
+              <div class="countdown">
+                <div><strong id="days">02</strong><span>Days</span></div><i>:</i>
+                <div><strong id="hours">12</strong><span>Hrs</span></div><i>:</i>
+                <div><strong id="minutes">45</strong><span>Min</span></div><i>:</i>
+                <div><strong id="seconds">30</strong><span>Sec</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-toolbar">
+            <div>
+              <span class="section-kicker">BEST SELLERS</span>
+              <h2>Customers are loving these.</h2>
+            </div>
+            <div class="filter-buttons" id="filters">
+              <button class="filter active" data-filter="all">All</button>
+              <button class="filter" data-filter="cakes">Cakes</button>
+              <button class="filter" data-filter="bread">Bread</button>
+              <button class="filter" data-filter="sweet">Sweet</button>
+            </div>
+          </div>
+
+          <div class="products-grid" id="productGrid">
+            <article class="product-card" data-type="cakes" data-name="Belgian Chocolate Cake">
+              <div class="product-image"><span class="badge">-15%</span><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Chocolate cake"><button class="quick-add add-product" data-product="Belgian Chocolate Cake" data-price="549">+</button></div>
+              <div class="product-info"><span class="product-category">Cakes</span><h3>Belgian Chocolate Cake</h3><div class="rating">★★★★★ <small>(218)</small></div><div class="price"><strong>₹549</strong><del>₹649</del><span>500 g</span></div></div>
+            </article>
+
+            <article class="product-card" data-type="cakes" data-name="Red Velvet Cake">
+              <div class="product-image"><span class="badge">-10%</span><img src="https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?auto=format&fit=crop&w=700&q=80" alt="Red velvet cake"><button class="quick-add add-product" data-product="Red Velvet Cake" data-price="599">+</button></div>
+              <div class="product-info"><span class="product-category">Cakes</span><h3>Red Velvet Cake</h3><div class="rating">★★★★★ <small>(174)</small></div><div class="price"><strong>₹599</strong><del>₹665</del><span>500 g</span></div></div>
+            </article>
+
+            <article class="product-card" data-type="bread" data-name="Classic Sourdough Loaf">
+              <div class="product-image"><span class="badge">FRESH</span><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Sourdough bread"><button class="quick-add add-product" data-product="Classic Sourdough Loaf" data-price="249">+</button></div>
+              <div class="product-info"><span class="product-category">Breads</span><h3>Classic Sourdough Loaf</h3><div class="rating">★★★★★ <small>(142)</small></div><div class="price"><strong>₹249</strong><del>₹280</del><span>400 g</span></div></div>
+            </article>
+
+            <article class="product-card" data-type="bread" data-name="Butter Croissant">
+              <div class="product-image"><span class="badge">-12%</span><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="Croissant"><button class="quick-add add-product" data-product="Butter Croissant" data-price="129">+</button></div>
+              <div class="product-info"><span class="product-category">Pastries</span><h3>Butter Croissant</h3><div class="rating">★★★★☆ <small>(96)</small></div><div class="price"><strong>₹129</strong><del>₹145</del><span>2 pcs</span></div></div>
+            </article>
+
+            <article class="product-card" data-type="sweet" data-name="Chocolate Chip Cookies">
+              <div class="product-image"><span class="badge">NEW</span><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=80" alt="Chocolate chip cookies"><button class="quick-add add-product" data-product="Chocolate Chip Cookies" data-price="199">+</button></div>
+              <div class="product-info"><span class="product-category">Cookies</span><h3>Chocolate Chip Cookies</h3><div class="rating">★★★★★ <small>(126)</small></div><div class="price"><strong>₹199</strong><del>₹230</del><span>250 g</span></div></div>
+            </article>
+
+            <article class="product-card" data-type="sweet" data-name="Strawberry Cheesecake">
+              <div class="product-image"><span class="badge">-18%</span><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=80" alt="Strawberry cheesecake"><button class="quick-add add-product" data-product="Strawberry Cheesecake" data-price="449">+</button></div>
+              <div class="product-info"><span class="product-category">Desserts</span><h3>Strawberry Cheesecake</h3><div class="rating">★★★★★ <small>(109)</small></div><div class="price"><strong>₹449</strong><del>₹549</del><span>450 g</span></div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section why-section" id="why-us">
+        <div class="container why-grid">
+          <div class="why-visual">
+            <img src="https://images.unsplash.com/photo-1517433367423-c7e5b0f35086?auto=format&fit=crop&w=1200&q=85" alt="Fresh bakery">
+            <div class="visual-card"><strong>100%</strong><span>freshly baked<br>with care</span></div>
+          </div>
+          <div class="why-copy">
+            <span class="section-kicker">THE BAKEHOUSE PROMISE</span>
+            <h2>A better bakery experience, from oven to doorstep.</h2>
+            <p>We use quality ingredients, traditional techniques and plenty of care to make every bite taste like it came straight from your favourite neighbourhood bakery.</p>
+            <div class="promise-list">
+              <div class="promise"><span class="promise-icon">✦</span><div><h3>Baked fresh every day</h3><p>Our bakers start early so your bread and pastries reach you at their best.</p></div></div>
+              <div class="promise"><span class="promise-icon">↗</span><div><h3>Fast & careful delivery</h3><p>Fresh bakes are packed securely and delivered quickly to your doorstep.</p></div></div>
+              <div class="promise"><span class="promise-icon">♡</span><div><h3>Quality ingredients</h3><p>Real butter, premium chocolate and carefully selected ingredients in every recipe.</p></div></div>
+            </div>
+            <a href="#contact" class="text-link">Learn more about BakeHouse <span>→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section steps-section">
+        <div class="container">
+          <div class="center-heading">
+            <span class="section-kicker">HOW IT WORKS</span>
+            <h2>Your favourite bakes, three simple steps.</h2>
+            <p>Choose, order and enjoy — we take care of the rest.</p>
+          </div>
+          <div class="steps-grid">
+            <div class="step-card"><span>01</span><div class="step-icon">⌕</div><h3>Pick your favourites</h3><p>Browse cakes, breads, pastries, cookies and desserts.</p></div>
+            <div class="step-card"><span>02</span><div class="step-icon">＋</div><h3>Build your basket</h3><p>Add your favourites and choose your preferred delivery option.</p></div>
+            <div class="step-card"><span>03</span><div class="step-icon">✓</div><h3>Relax. We deliver.</h3><p>Your fresh bakes are packed with care and sent to your door.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews-section" id="reviews">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="section-kicker">REAL CUSTOMERS. REAL LOVE.</span><h2>What our customers say.</h2></div>
+            <div class="review-score"><strong>4.9</strong><span>★★★★★<small>2,100+ reviews</small></span></div>
+          </div>
+          <div class="reviews-grid">
+            <article class="review-card"><div class="quote">“</div><p>The chocolate cake was soft, rich and absolutely delicious. It was the highlight of our birthday celebration!</p><div class="reviewer"><span>AK</span><div><strong>Ananya Krishnan</strong><small>Verified customer</small></div></div></article>
+            <article class="review-card featured-review"><div class="quote">“</div><p>I ordered croissants and bread in the morning and they arrived warm. Amazing freshness and packaging.</p><div class="reviewer"><span>RS</span><div><strong>Rahul Sharma</strong><small>Verified customer</small></div></div></article>
+            <article class="review-card"><div class="quote">“</div><p>The weekend offers are fantastic. Their cookies and cheesecakes are now a regular part of our family evenings.</p><div class="reviewer"><span>PN</span><div><strong>Priya Nair</strong><small>Verified customer</small></div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="container contact-wrap">
+          <div class="contact-copy">
+            <span class="section-kicker">LET'S STAY CONNECTED</span>
+            <h2>Life is better<br>with something <em>sweet.</em></h2>
+            <p>Get weekly offers, new bakes and celebration cake updates in your inbox.</p>
+            <div class="contact-details">
+              <a href="tel:+919876543210"><span>☎</span> +91 98765 43210</a>
+              <a href="mailto:hello@bakehouse.in"><span>✉</span> hello@bakehouse.in</a>
+              <span><span>⌖</span> 24 Bakery Road, Chennai, Tamil Nadu</span>
+            </div>
+          </div>
+          <form class="newsletter" id="newsletterForm">
+            <div class="newsletter-head"><span>BAKERY NEWS</span><small>Join 8,000+ subscribers</small></div>
+            <label for="email">Your email address</label>
+            <div class="email-row"><input id="email" type="email" placeholder="you@example.com" required><button class="btn btn-primary" type="submit">Subscribe →</button></div>
+            <small class="form-note">No spam. Just delicious offers and fresh-bake updates.</small>
+            <div class="newsletter-success" id="newsletterSuccess">✓ You're on the list. Welcome to BakeHouse!</div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-top">
+        <div>
+          <a href="#home" class="brand footer-brand"><span class="brand-mark">B</span><span>bake<span>house</span></span></a>
+          <p>Freshly baked happiness, every day.</p>
+        </div>
+        <div class="footer-links">
+          <div><strong>Explore</strong><a href="#categories">Categories</a><a href="#deals">Deals</a><a href="#why-us">Our promise</a></div>
+          <div><strong>Help</strong><a href="#contact">Contact us</a><a href="#contact">Delivery info</a><a href="#contact">Returns</a></div>
+          <div><strong>Follow</strong><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">WhatsApp</a></div>
+        </div>
+      </div>
+      <div class="container footer-bottom"><span>© 2026 BakeHouse. All rights reserved.</span><span>Made fresh with love.</span></div>
+    </footer>
+
+    <div class="floating-actions" aria-label="Quick contact">
+      <a class="float-btn whatsapp" href="https://wa.me/919876543210?text=Hello%20BakeHouse%2C%20I%20need%20help%20with%20my%20order." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">◔</a>
+      <a class="float-btn phone" href="tel:+919876543210" aria-label="Call BakeHouse">☎</a>
+      <a class="float-btn mail" href="mailto:hello@bakehouse.in" aria-label="Email BakeHouse">✉</a>
+    </div>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+      <div class="drawer-head"><div><span class="section-kicker">YOUR BASKET</span><h3>Shopping cart</h3></div><button id="closeCart">×</button></div>
+      <div class="cart-items" id="cartItems"><div class="empty-cart">Your basket is empty.<br><small>Add a few favourites to get started.</small></div></div>
+      <div class="cart-footer"><div><span>Estimated total</span><strong id="cartTotal">₹0</strong></div><button class="btn btn-primary checkout-btn" id="checkoutBtn">Proceed to checkout →</button></div>
+    </aside>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="toast" id="toast">Added to your basket ✓</div>
+    <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+    <script src="script1.js"></script>
+  </body>
+  </html>
